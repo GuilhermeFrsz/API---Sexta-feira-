@@ -1,0 +1,16 @@
+Próximo passo natural
+
+1️⃣ Converter /chat para receber JSON
+2️⃣ Adicionar personalidade fixa da Sexta-feira
+3️⃣ Implementar SSE padrão web
+4️⃣ Escrever README técnico comentado
+
+
+
+ Próximo passo 
+
+1️⃣ Otimizar código removendo LangChain
+2️⃣ Ajustar streaming para SSE (padrão web)
+3️⃣ Criar personalidade fixa da Sexta-feira
+4️⃣ Escrever README explicando decisões técnicas
+
